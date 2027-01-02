@@ -14,7 +14,7 @@ export const personalInfo: PersonalInfo = {
 
 export const skills: Skill[] = [
     { id: '1', name: 'Odoo', image: asset("assets/img/odoo.png") },
-    { id: '2', name: 'php', image: asset("assets/img/php.jpg") },
+    { id: '2', name: 'PHP', image: asset("assets/img/php.jpg") },
     { id: '3', name: 'Supabase', image: asset("assets/img/supabase.png") },
     { id: '4', name: 'Python', image: asset("assets/img/python.png") },
     { id: '5', name: 'Tailwind', image: asset("assets/img/tailwindcss.png") },

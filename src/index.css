@@ -11,7 +11,7 @@ html {
 }
 
 :root {
-  --primary-text: #292929;
+  --primary-text: #222222;
   --background: #ffffff;
 }
 
@@ -20,6 +20,14 @@ body {
   color: var(--primary-text);
   font-family: var(--font-sans);
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle monochrome dot grid for hero backdrop */
+.bg-dot-grid {
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 /* Custom Minimalist Thin Gray Scrollbar (Visible on Hover) */
